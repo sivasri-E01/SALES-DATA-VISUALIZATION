@@ -1,0 +1,14 @@
+{
+  "rows_read": 2823,
+  "columns_read": 25,
+  "exact_duplicate_rows_removed": 0,
+  "rows_after_deduplication": 2823,
+  "missing_cells_before_cleaning": 5157,
+  "missing_cells_after_cleaning": 5157,
+  "numeric_coercion_failures": {
+    "Sales": 0,
+    "Quantity Ordered": 0,
+    "Price Each": 0
+  },
+  "invalid_dates": 0
+}

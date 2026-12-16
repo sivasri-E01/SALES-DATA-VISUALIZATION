@@ -1,0 +1,34 @@
+{
+  "quality": {
+    "rows_read": 2823,
+    "columns_read": 25,
+    "exact_duplicate_rows_removed": 0,
+    "rows_after_deduplication": 2823,
+    "missing_cells_before_cleaning": 5157,
+    "missing_cells_after_cleaning": 5157,
+    "numeric_coercion_failures": {
+      "Sales": 0,
+      "Quantity Ordered": 0,
+      "Price Each": 0
+    },
+    "invalid_dates": 0
+  },
+  "findings": {
+    "row_count_after_deduplication": 2823,
+    "column_count": 25,
+    "total_sales": 10032628.85,
+    "mean_order_line_sales": 3553.889071909316,
+    "highest_sales_product_line": "Classic Cars",
+    "highest_sales_product_line_sales": 3919615.66,
+    "highest_sales_product_line_share_percent": 39.06867999009054,
+    "highest_sales_territory": "EMEA",
+    "highest_sales_territory_sales": 4979272.41,
+    "highest_sales_territory_share_of_all_sales_percent": 49.63078455752901,
+    "rows_with_territory": 1749,
+    "rows_missing_territory": 1074,
+    "first_month": "2003-01",
+    "last_month": "2005-05",
+    "peak_sales_month": "2004-11",
+    "peak_month_sales": 1089048.01
+  }
+}
